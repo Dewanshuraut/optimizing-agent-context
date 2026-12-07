@@ -185,4 +185,8 @@ python scripts/probe_context.py --target .
 
 ## License
 
-Released under the [MIT License](LICENSE).
+Copyright (c) 2026 Dewanshuraut — released under the [MIT License](LICENSE).
+
+- **Permissions:** Free to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the software and documentation.
+- **Condition:** Include the original copyright notice and permission notice in all copies or substantial portions of the software.
+- **Warranty & Liability:** Provided "as is", without warranty of any kind, express or implied. See [LICENSE](LICENSE) for the full legal text.
